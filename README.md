@@ -1,6 +1,6 @@
-💼 TAIO Hub CRM
+💼 Ophion CRM
 
-TAIO Hub CRM is a powerful, secure, and commercial customer relationship management system designed to help businesses manage leads, clients, sales, and communications — all in one place.
+Ophion CRM is a powerful, secure, and commercial customer relationship management system designed to help businesses manage leads, clients, sales, and communications — all in one place.
 
 © 2025 TAIO Hub — All rights reserved.
 This software is proprietary and commercial.
@@ -97,7 +97,7 @@ Copyright © 2025 TAIO Hub
 All rights reserved.
 
 This software is licensed, not sold.
-By installing or using TAIO Hub CRM, you agree to the Commercial License Agreement provided with this software.
+By installing or using Ophion CRM, you agree to the Commercial License Agreement provided with this software.
 
 You may not:
 
@@ -118,8 +118,6 @@ TAIO Hub
 📍 Website: https://taiohub.com
 
 📧 Email: support@taiohub.com
-
-📞 Phone: +14994638
 
 ⚠️ Disclaimer
 
