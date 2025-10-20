@@ -1,72 +1,47 @@
-Commercial License Agreement (Proprietary Software)
-
-Copyright (c) 2025 TAIO Hub
+Ophion CRM – Commercial Software License Agreement
+Copyright © 2025 Jimmy Balti
 All rights reserved.
 
-This Commercial License Agreement (the "Agreement") is a legal agreement between you (an individual or a single entity, "Licensee") and TAIO Hub ("Licensor") for the use of the software product named "Ophion CRM" (the "Software"), including any associated media, documentation, updates, and online services.
+IMPORTANT: Please read this agreement carefully before installing, using, or distributing this software.
 
-BY INSTALLING, COPYING, DOWNLOADING, ACCESSING, OR USING THE SOFTWARE YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THE TERMS, DO NOT INSTALL, COPY, DOWNLOAD, ACCESS, OR USE THE SOFTWARE.
+1. GRANT OF LICENSE
+This license permits a single individual or organization (the "Licensee") to install and use one copy of Ophion CRM for internal business use only. 
+The Licensee may not host the software for third parties, nor make it available as a service (SaaS) without prior written permission from Jimmy Balti.
 
-1. License Grant
-   1.1 Subject to payment of the applicable fees and compliance with the terms of this Agreement, Licensor grants Licensee a limited, non-exclusive, non-transferable, revocable license to use one copy of the Software solely for Licensee's internal business purposes and only in accordance with the license tier purchased (e.g., "Single Seat", "Company", "Enterprise") and any related documentation or specifications provided by Licensor.
-   1.2 Any modifications, updates, upgrades, patches, or bug fixes provided by Licensor are subject to the terms of this Agreement and applicable support/maintenance plan purchased by Licensee.
+2. OWNERSHIP
+Ophion CRM is proprietary software. All rights, title, and interest in and to the software remain with the author, Jimmy Balti.
 
-2. Restrictions
-   Licensee shall not, and shall not permit any third party to:
-   a) Copy, distribute, rent, lease, sublicense, sell, transfer, or otherwise make the Software available to third parties except as expressly permitted in a separate written agreement with Licensor;
-   b) Reverse engineer, decompile, disassemble, attempt to derive the source code, or create derivative works based on the Software, except to the extent applicable law expressly prohibits such restriction;
-   c) Remove, alter, or obscure any proprietary notices (including copyright notices) on the Software;
-   d) Use the Software in any manner that violates applicable law or export control regulations;
-   e) Use the Software to provide a hosted software-as-a-service platform or managed service to third parties without a written agreement with Licensor.
+3. RESTRICTIONS
+You may not:
+- Copy, share, or redistribute the software to any third party.
+- Resell, sublicense, or lease the software.
+- Reverse-engineer, decompile, or disassemble the software.
+- Modify or create derivative works based on the software.
+- Use the software to provide hosting or software-as-a-service (SaaS) offerings to others.
 
-3. Ownership
-   3.1 The Software is licensed, not sold. Licensor retains all right, title, and interest, including all intellectual property rights, in and to the Software and any copies, modifications, or derivative works thereof.
-   3.2 Licensee obtains no rights in the Software other than those expressly granted in this Agreement.
+4. BACKUPS
+You may make a single backup copy of the software for archival purposes, provided that all proprietary notices remain intact.
 
-4. Fees and Payment
-   4.1 Use of the Software is subject to the payment terms described in the ordering document, invoice, or separate agreement between the parties. All fees are non-refundable except as required by applicable law or by a separate written agreement.
-   4.2 Licensor may change fees for renewals or additional services upon prior notice as set forth in a separate agreement.
+5. SUPPORT & UPDATES
+Support or updates may be offered separately under a valid maintenance or support agreement. 
+For support, contact via WhatsApp: https://wa.link/b3rw6d or visit: https://github.com/jimmybalti
 
-5. Support and Maintenance
-   5.1 Licensor may offer support, maintenance, or professional services under a separate support agreement. If Licensee purchases a support plan, the scope and duration of support are defined in that plan.
-   5.2 Licensor is not obligated to provide updates, upgrades, or new releases unless specified in a separate support/maintenance agreement.
+6. TERMINATION
+This license is effective until terminated. 
+Jimmy Balti may terminate this license if you fail to comply with any terms or conditions. 
+Upon termination, you must delete all copies of the software.
 
-6. Confidentiality
-   6.1 Each party shall treat as confidential all non-public information disclosed by the other party that is marked as confidential or that reasonably should be understood to be confidential. Confidential information shall be used only to exercise rights and perform obligations under this Agreement.
+7. NO WARRANTY
+This software is provided "AS IS" without warranty of any kind. 
+The entire risk arising out of use or performance of the software remains with you.
 
-7. Warranty Disclaimer
-   7.1 THE SOFTWARE IS PROVIDED "AS IS" AND, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
-   7.2 LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET LICENSEE'S REQUIREMENTS OR OPERATE UNINTERRUPTED OR ERROR-FREE.
+8. LIMITATION OF LIABILITY
+In no event shall Jimmy Balti be liable for any damages (including loss of profits, business interruption, or loss of data) arising out of the use or inability to use this software, even if advised of the possibility of such damages.
 
-8. Limitation of Liability
-   8.1 TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT WILL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, LOSS OF PROFITS, DATA, GOODWILL, OR BUSINESS INTERRUPTION ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT OR THE USE OR PERFORMANCE OF THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
-   8.2 LICENSOR'S TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT SHALL NOT EXCEED THE AMOUNTS PAID BY LICENSEE TO LICENSOR FOR THE SOFTWARE DURING THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY. IF NO PAYMENTS HAVE BEEN MADE, LICENSOR'S LIABILITY SHALL NOT EXCEED ONE HUNDRED U.S. DOLLARS (USD $100).
+9. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with applicable international copyright and intellectual property laws.
 
-9. Indemnification
-   Licensee shall indemnify, defend and hold harmless Licensor from and against any claims, liabilities, losses, damages, and expenses (including reasonable attorneys' fees) arising from Licensee's breach of this Agreement, violation of law, or use of the Software in a manner not authorized by this Agreement.
+By installing, copying, or otherwise using Ophion CRM, you acknowledge that you have read, understood, and agreed to be bound by the terms of this license.
 
-10. Term and Termination
-   10.1 This Agreement is effective upon Licensee's acceptance and continues for the term specified in the ordering document or until terminated as provided herein.
-   10.2 Licensor may terminate this Agreement immediately if Licensee breaches any material term and fails to cure within thirty (30) days of written notice. Upon termination, Licensee shall cease all use of the Software and promptly delete or return all copies of the Software and related materials.
-   10.3 Termination shall not relieve Licensee of any payment obligations accrued prior to termination.
-
-11. Export Compliance
-   Licensee acknowledges compliance with all applicable export control laws and regulations. Licensee agrees not to export, directly or indirectly, any portion of the Software in violation of such laws.
-
-12. Governing Law and Dispute Resolution
-   This Agreement shall be governed by and construed in accordance with the laws of All Asia, United States, United Kingdom, and Ireland, without regard to principles of conflict of laws. Any dispute arising out of or relating to this Agreement shall be resolved in the courts of one of these jurisdictions as determined by the Licensor.
-
-13. Third-Party Components
-   The Software may include third-party components which are subject to separate license terms. Where applicable, those third-party license terms will be provided in the documentation or in a NOTICE file distributed with the Software.
-
-14. Changes to this Agreement
-   Licensor may update or modify the terms of this Agreement for future releases of the Software; changes do not apply retroactively to copies already licensed unless expressly agreed in writing.
-
-15. Miscellaneous
-   15.1 Entire Agreement: This Agreement constitutes the entire agreement between the parties with respect to the Software and supersedes all prior and contemporaneous agreements or communications.
-   15.2 Severability: If any provision of this Agreement is found invalid or unenforceable, the remaining provisions shall remain in full force and effect.
-   15.3 Assignment: Licensee may not assign or transfer this Agreement or any rights hereunder without Licensor's prior written consent. Licensor may assign this Agreement without consent.
-   15.4 Notices: All notices must be in writing and delivered to the addresses set forth in the ordering document or as otherwise provided.
-   15.5 Privacy: Licensee's use of the Software is subject to Licensor's Privacy Policy, if any, which will be provided separately.
-
-Disclaimer: This template is provided for convenience and does not constitute legal advice. You should consult with a qualified attorney to tailor the license to your product, business model, and jurisdictions of operation.
+© 2025 Jimmy Balti
+All rights reserved.
